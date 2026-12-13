@@ -136,7 +136,7 @@ Altertable.setup {
 }
 ```
 
-Audience mode requires an environment-bound Product Analytics API key. It keeps state, consent, and queued events in memory only, ignores `identify`, `alias`, and `updateTraits`, and, after `beforeSend` runs, limits automatic context to SDK metadata, release, `$url` (origin and path), and `$referer` (origin). Custom properties are sent as-is. The mode is fixed per client; call `setup` again to change it.
+Audience mode requires an environment-bound Product Analytics API key. It keeps state, consent, and queued events in memory only, ignores `identify`, `alias`, and `updateTraits`, and, after `beforeSend` runs, limits automatic context to SDK metadata, release, `$url` (origin and path), and `$referer` (origin). Custom properties are sent as-is, except for reserved audience context fields (`$url`, `$referer`, and `$viewport`). Audience requests do not retain response cookies or use ambient cookie credentials, including on redirects and retries. The mode is fixed per client; call `setup` again to change it.
 
 ### Event Tracking
 
