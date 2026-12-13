@@ -8,6 +8,7 @@ All notable changes to this project will be documented in this file.
 - Add `TrackingMode.AUDIENCE` for identity-free, memory-only audience measurement.
 
 ### Changed
+- Reconcile the pinned v0.14.0 analytics specification with audience and environment-deprecation behavior; verify fixtures through the default HTTP engine.
 - Deprecate `environment`; it is no longer sent. Use an environment-bound API key, and flush events sent with an unbound key before upgrading.
 
 ### Fixed
